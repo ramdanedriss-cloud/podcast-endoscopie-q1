@@ -1,5 +1,24 @@
 [
   {
+    "id": "ep_2026-12-28_2",
+    "date": "2026-12-28",
+    "title": "Mucosectomie du côlon droit : faut-il vraiment tout clipper ?",
+    "journal": "Endoscopy",
+    "pmid": "42636871",
+    "doi": "10.1055/a-2944-4098",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42636871/",
+    "audio": "audio/ep_2026-12-28_2.mp3",
+    "duration_sec": 322,
+    "duration_label": "5 min 22 s",
+    "summary": "Analyse appariée par score de propension (470 patients du registre ACE) évaluant le clippage prophylactique systématique après mucosectomie de grands polypes non pédiculés (≥ 20 mm) du côlon droit : impact sur le saignement retardé à 14 jours selon le segment colique et le caractère complet ou partiel de la fermeture.",
+    "key_points": [
+      "La fermeture prophylactique par clips réduit globalement le saignement cliniquement significatif à 14 jours (3,4 % vs 11,1 % ; NNT = 13).",
+      "L'effet protecteur est marqué à l'angle hépatique (0 % vs 17,2 %) et au côlon ascendant (2,0 % vs 10,1 %), mais non significatif au cæcum (8,2 % vs 13,7 %).",
+      "Une fermeture partielle semble offrir une protection comparable à une fermeture complète (3,3 % vs 3,5 % d'hémorragie retardée) : ne pas renoncer à clipper un défect difficile à affronter intégralement.",
+      "Préciser dans le compte-rendu : taille ≥ 20 mm, sous-localisation exacte (cæcum, côlon ascendant, angle hépatique), pose de clips et caractère complet ou partiel de la fermeture."
+    ]
+  },
+  {
     "id": "ep_2026-12-28",
     "date": "2026-12-28",
     "title": "Petits polypes colorectaux : JNET ou pit pattern avec l'endoscopie nouvelle génération ?",
