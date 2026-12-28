@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Endoscopie Q1 Quotidien</title>
+  <meta name="description" content="Chaque soir à 20h, un podcast français (Alex & Camille) résumant un article récent d'endoscopie digestive issu d'une revue Q1." />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <img src="icon.svg" alt="Endoscopie Q1 Quotidien" class="logo" />
+      <div>
+        <h1>Endoscopie Q1 Quotidien</h1>
+        <p class="subtitle">Veille audio en endoscopie digestive · Revues Q1 · Chaque soir à 20h (Alex &amp; Camille)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="searchInput" type="search" placeholder="Rechercher un épisode, une revue, un mot-clé..." autocomplete="off" />
+      <select id="journalFilter">
+        <option value="">Toutes les revues</option>
+      </select>
+    </section>
+
+    <section id="nowPlaying" class="now-playing hidden" aria-live="polite">
+      <div class="np-meta">
+        <span class="badge" id="npJournal"></span>
+        <span class="np-date" id="npDate"></span>
+      </div>
+      <h2 id="npTitle"></h2>
+      <p id="npSummary" class="np-summary"></p>
+      <audio id="audioPlayer" controls preload="metadata"></audio>
+      <div class="np-actions">
+        <div class="speed-group" aria-label="Vitesse de lecture">
+          <button type="button" data-speed="1">1×</button>
+          <button type="button" data-speed="1.25">1.25×</button>
+          <button type="button" data-speed="1.5">1.5×</button>
+        </div>
+        <a id="npPubmed" class="btn-link" href="#" target="_blank" rel="noopener noreferrer">Voir sur PubMed ↗</a>
+        <a id="npDownload" class="btn-link secondary" href="#" download>Télécharger MP3</a>
+      </div>
+      <div id="npKeyPoints" class="key-points"></div>
+    </section>
+
+    <section class="episodes-section">
+      <div class="section-head">
+        <h2>Épisodes</h2>
+        <span id="episodeCount" class="muted"></span>
+      </div>
+      <div id="episodesList" class="episodes-list"></div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>Synthèse générée automatiquement à partir des publications PubMed / Europe PMC des revues Q1 d'hépato-gastroentérologie et d'endoscopie digestive.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
