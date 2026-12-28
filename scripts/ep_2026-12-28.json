@@ -1,0 +1,89 @@
+{
+  "segments": [
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Bonsoir à tous et bienvenue dans Endoscopie Q1 Quotidien. Camille, aujourd'hui on revient sur un geste qu'on fait tous les jours en salle de coloscopie : le diagnostic optique des petits polypes colorectaux, ceux de moins de dix millimètres."
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "CAMILLE",
+      "text": "Oui, et c'est un vrai sujet pratique ! Avec l'arrivée des endoscopes haute définition de nouvelle génération, notamment le système EVIS X1, la grande question reste la même : quand on regarde un petit polype pour décider s'il est adénomateux ou festonné, vaut-il mieux s'appuyer sur la classification JNET ou sur la classification du pit pattern ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Surtout quand on n'est pas forcément hyper-spécialiste en caractérisation optique. Parce que sur le papier, les deux classifications marchent très bien dans les mains d'experts... mais qu'est-ce que ça donne dans la vraie vie, entre un endoscopiste expert et un non-expert ?"
+    },
+    {
+      "chapter": "Le cœur de la question clinique",
+      "speaker": "CAMILLE",
+      "text": "C'est exactement ce que cette analyse secondaire d'un grand essai prospectif multicentrique vient éclairer. L'équipe a évalué plus de mille huit cents lésions colorectales avec la classification JNET, dont la grande majorité mesurait moins d'un centimètre, et plus de mille six cents lésions avec le pit pattern. Les adénocarcinomes étaient exclus, donc on est vraiment dans le tout-venant du petit polype qu'on rencontre au quotidien."
+    },
+    {
+      "chapter": "Le cœur de la question clinique",
+      "speaker": "ALEX",
+      "text": "Concrètement, qu'est-ce que l'analyse compare entre les deux approches ?"
+    },
+    {
+      "chapter": "Le cœur de la question clinique",
+      "speaker": "CAMILLE",
+      "text": "Elle mesure la sensibilité, la spécificité et la valeur prédictive négative pour distinguer un adénome d'une lésion festonnée, avec un focus très parlant : l'écart de performance entre les endoscopistes experts et les non-experts."
+    },
+    {
+      "chapter": "Ce qui change vraiment en salle d'endoscopie",
+      "speaker": "ALEX",
+      "text": "Alors, verdict : est-ce que l'un des deux systèmes creuse l'écart quand on manque d'expérience ?"
+    },
+    {
+      "chapter": "Ce qui change vraiment en salle d'endoscopie",
+      "speaker": "CAMILLE",
+      "text": "Clairement oui ! Avec la classification JNET, les performances diagnostiques restent élevées et surtout très homogènes : pas de différence marquée entre les experts et les non-experts, que ce soit pour la sensibilité, la spécificité ou la valeur prédictive négative."
+    },
+    {
+      "chapter": "Ce qui change vraiment en salle d'endoscopie",
+      "speaker": "ALEX",
+      "text": "C'est rassurant pour le terrain. Et du côté du pit pattern ?"
+    },
+    {
+      "chapter": "Ce qui change vraiment en salle d'endoscopie",
+      "speaker": "CAMILLE",
+      "text": "Là, l'expérience pèse beaucoup plus lourd. L'écart entre experts et non-experts atteint environ cinq points sur la sensibilité, et surtout dix points sur la valeur prédictive négative. Autrement dit, avec le pit pattern, un regard moins entraîné risque nettement plus de se tromper au moment d'exclure une lésion adénomateuse."
+    },
+    {
+      "chapter": "Ce qui change vraiment en salle d'endoscopie",
+      "speaker": "ALEX",
+      "text": "Pourquoi une telle différence en pratique ?"
+    },
+    {
+      "chapter": "Ce qui change vraiment en salle d'endoscopie",
+      "speaker": "CAMILLE",
+      "text": "Parce que le pit pattern demande une lecture fine de l'architecture des glandes et une habitude visuelle plus exigeante, souvent couplée à une coloration ou une forte magnification. À l'inverse, la classification JNET combine la vascularisation et la surface en mode NBI : sur un endoscope nouvelle génération bien réglé, le contraste saute beaucoup plus vite aux yeux, ce qui la rend plus reproductible d'un opérateur à l'autre."
+    },
+    {
+      "chapter": "Impact sur les stratégies « resect-and-discard » et « leave-in-situ »",
+      "speaker": "ALEX",
+      "text": "Du coup, si on pense aux stratégies qui visent à éviter l'analyse anatomopathologique systématique pour les tout petits polypes — réséquer et jeter, ou laisser en place les petits hyperplasiques du rectosigmoïde — qu'est-ce que ça implique ?"
+    },
+    {
+      "chapter": "Impact sur les stratégies « resect-and-discard » et « leave-in-situ »",
+      "speaker": "CAMILLE",
+      "text": "Ça implique que la sécurité de ces stratégies repose avant tout sur la fiabilité de la valeur prédictive négative chez l'ensemble des praticiens, pas seulement chez quelques experts. Un outil qui reste fiable quel que soit le niveau d'expérience devient indispensable pour généraliser ce type de pratique sans prendre de risque."
+    },
+    {
+      "chapter": "Message pratique pour le compte-rendu et le quotidien",
+      "speaker": "ALEX",
+      "text": "Si on résume les réflexes à garder dès demain en salle ?"
+    },
+    {
+      "chapter": "Message pratique pour le compte-rendu et le quotidien",
+      "speaker": "CAMILLE",
+      "text": "Trois messages simples. Premièrement, sur les petits polypes colorectaux vus en haute définition nouvelle génération, adoptez la classification JNET en routine : elle est plus robuste et moins dépendante de l'opérateur que le pit pattern. Deuxièmement, si vous utilisez encore surtout le pit pattern et que vous n'êtes pas expert en chromo-endoscopie, gardez à l'esprit que la marge d'erreur pour écarter un adénome est plus importante : ne vous fiez pas uniquement à votre diagnostic optique pour laisser une lésion en place. Et troisièmement, notez systématiquement la classification JNET utilisée dans votre compte-rendu endoscopique, c'est ce qui structure votre démarche et vous aide à progresser de façon reproductible."
+    },
+    {
+      "chapter": "Message pratique pour le compte-rendu et le quotidien",
+      "speaker": "ALEX",
+      "text": "Clair, concret, et directement applicable dès la prochaine coloscopie. Merci Camille, et à demain soir vingt heures pour un nouvel épisode d'Endoscopie Q1 Quotidien !"
+    }
+  ]
+}
