@@ -1,5 +1,27 @@
 [
   {
+    "id": "ep_2026-12-29",
+    "date": "2026-12-29",
+    "title": "Drainage biliaire palliatif par CPRE : quelle prothèse métallique choisir ?",
+    "article_title": "Types of self-expandable metal stents for palliative drainage of unresectable extrahepatic malignant biliary obstruction: a network meta-analysis of randomized controlled trials.",
+    "authors": "Simadibrata DM, Guralwar C, Aggarwal M, Hassett LC, Vanella G, Chandrasekhara V",
+    "pub_date": "Janvier 2027 (Epub 29 août 2026)",
+    "journal": "Endoscopy",
+    "pmid": "42667933",
+    "doi": "10.1055/a-2948-9408",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42667933/",
+    "audio": "audio/ep_2026-12-29.mp3",
+    "duration_sec": 301,
+    "duration_label": "5 min 01 s",
+    "summary": "Méta-analyse en réseau d'essais contrôlés randomisés (10 ECR, 1 659 patients) comparant les prothèses métalliques auto-expansibles totalement couvertes (FCSEMS), partiellement couvertes (PCSEMS) et non couvertes (UCSEMS) en CPRE pour drainage palliatif d'une obstruction biliaire maligne extrahépatique non résécable.",
+    "key_points": [
+      "Aucune différence significative entre FCSEMS, PCSEMS et UCSEMS sur le taux global de récidive d'obstruction biliaire, le délai avant ré-obstruction ou la survie globale.",
+      "Profils mécaniques opposés : les prothèses non couvertes ont les taux les plus bas de migration, de croissance tumorale aux extrémités et d'obstruction par boue biliaire, tandis que les totalement couvertes préviennent le mieux l'envahissement tumoral intraprothétique.",
+      "Alerte sécurité majeure : chez les patients ayant encore leur vésicule biliaire en place, les prothèses totalement couvertes entraînent significativement plus de cholécystites aiguës que les non couvertes — un surrisque non observé avec les partiellement couvertes.",
+      "Vérifier et documenter avant la CPRE le statut vésiculaire (vésicule intacte vs cholécystectomie), ainsi que le type exact de prothèse posée et les signes d'alerte à surveiller dans le compte-rendu."
+    ]
+  },
+  {
     "id": "ep_2026-12-28_2",
     "date": "2026-12-28",
     "title": "Mucosectomie du côlon droit : faut-il vraiment tout clipper ?",
