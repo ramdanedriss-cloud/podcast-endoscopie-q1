@@ -12,6 +12,7 @@ const els = {
   npJournal: document.getElementById("npJournal"),
   npDate: document.getElementById("npDate"),
   npTitle: document.getElementById("npTitle"),
+  npSource: document.getElementById("npSource"),
   npSummary: document.getElementById("npSummary"),
   npPubmed: document.getElementById("npPubmed"),
   npDownload: document.getElementById("npDownload"),
@@ -26,12 +27,43 @@ function formatDuration(sec) {
   return `${m} min ${String(s).padStart(2, "0")} s`;
 }
 
+function formatAuthors(authors) {
+  if (!authors) return "";
+  return Array.isArray(authors) ? authors.join(", ") : String(authors);
+}
+
+function formatAuthorsShort(authors) {
+  const list = Array.isArray(authors)
+    ? authors
+    : String(authors || "").split(",").map((s) => s.trim()).filter(Boolean);
+  if (list.length <= 3) return list.join(", ");
+  return `${list[0]}, ${list[1]}, … ${list[list.length - 1]}`;
+}
+
 function selectEpisode(ep, autoplay = false) {
   state.activeId = ep.id;
   els.np.classList.remove("hidden");
   els.npJournal.textContent = ep.journal;
   els.npDate.textContent = [ep.date, ep.duration_label || formatDuration(ep.duration_sec)].filter(Boolean).join(" · ");
   els.npTitle.textContent = ep.title;
+
+  const authorsFull = formatAuthors(ep.authors);
+  const srcParts = [];
+  if (ep.article_title) {
+    srcParts.push(`<div class="source-title">${escapeHtml(ep.article_title)}</div>`);
+  }
+  const metaLine = [authorsFull, ep.pub_date].filter(Boolean).map(escapeHtml).join(" · ");
+  if (metaLine) {
+    srcParts.push(`<div class="source-meta">${metaLine}</div>`);
+  }
+  if (srcParts.length) {
+    els.npSource.innerHTML = srcParts.join("");
+    els.npSource.classList.remove("hidden");
+  } else {
+    els.npSource.innerHTML = "";
+    els.npSource.classList.add("hidden");
+  }
+
   els.npSummary.textContent = ep.summary || "";
   els.npPubmed.href = ep.pubmed_url || `https://pubmed.ncbi.nlm.nih.gov/${ep.pmid}/`;
   els.npDownload.href = ep.audio;
@@ -60,7 +92,8 @@ function getFiltered() {
   return state.episodes.filter((ep) => {
     if (j && ep.journal !== j) return false;
     if (!q) return true;
-    const hay = `${ep.title} ${ep.journal} ${ep.summary || ""} ${(ep.key_points || []).join(" ")}`.toLowerCase();
+    const authorsStr = formatAuthors(ep.authors);
+    const hay = `${ep.title} ${ep.article_title || ""} ${authorsStr} ${ep.pub_date || ""} ${ep.journal} ${ep.summary || ""} ${(ep.key_points || []).join(" ")}`.toLowerCase();
     return hay.includes(q);
   });
 }
@@ -76,6 +109,10 @@ function render() {
     .map((ep) => {
       const isActive = ep.id === state.activeId;
       const meta = [ep.date, ep.duration_label || formatDuration(ep.duration_sec)].filter(Boolean).join(" · ");
+      const sourceInfo = [
+        ep.article_title ? `<span class="ep-source-title">${escapeHtml(ep.article_title)}</span>` : "",
+        [formatAuthorsShort(ep.authors), ep.pub_date].filter(Boolean).map(escapeHtml).join(" · "),
+      ].filter(Boolean).join("<br />");
       return `
         <article class="episode-card ${isActive ? "active" : ""}" data-id="${escapeHtml(ep.id)}">
           <div class="ep-top">
@@ -83,6 +120,7 @@ function render() {
             <span class="muted">${escapeHtml(meta)}</span>
           </div>
           <h3 class="ep-title">${escapeHtml(ep.title)}</h3>
+          ${sourceInfo ? `<p class="ep-source">${sourceInfo}</p>` : ""}
           <p class="ep-summary">${escapeHtml(ep.summary || "")}</p>
         </article>
       `;
