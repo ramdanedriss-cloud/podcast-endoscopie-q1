@@ -1,0 +1,129 @@
+{
+  "segments": [
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Bonsoir à tous et bienvenue dans Endoscopie Q1 Quotidien. Camille, ce soir on passe du côté des urgences et des astreintes d'endoscopie avec un grand classique qui met toujours la pression aux équipes : l'hémorragie digestive haute aiguë. On connaît tous les recommandations sur les délais d'endoscopie et les règles d'hémostase sur les ulcères ou les varices. Mais sur le terrain, à l'échelle de tout un système de santé, est-ce qu'on les applique vraiment ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "CAMILLE",
+      "text": "C'est une question cruciale, Alex, parce qu'il y a souvent un fossé entre ce qu'on écrit dans les recommandations et ce qui se passe réellement à deux heures du matin ou un samedi après-midi ! Et justement, un très grand audit prospectif national britannique publié dans la revue Gastroenterology vient de photographier la prise en charge réelle de l'hémorragie digestive haute aiguë dans près de cent cinquante hôpitaux, avec plus de quatre mille deux cents endoscopies réalisées chez des patients hospitalisés."
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Et cet audit compare même la situation actuelle à un précédent audit national de référence qui datait de deux mille sept, c'est bien ça ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "CAMILLE",
+      "text": "Exactement. Les auteurs ont évalué la conformité aux recommandations européennes de l'ESGE et aux référentiels britanniques sur trois piliers très concrets : le délai d'accès à l'endoscopie, la réalisation d'une hémostase adaptée à chaque lésion, et l'association systématique d'un second geste lorsqu'on injecte de l'adrénaline. Et ils ont aussi mesuré l'évolution du taux de récidive hémorragique hospitalière par rapport à l'audit précédent."
+    },
+    {
+      "chapter": "Délais d'endoscopie et effet week-end",
+      "speaker": "ALEX",
+      "text": "Alors commençons par le premier pilier : le chrono. Quand un patient arrive pour une hémorragie digestive haute, est-ce que la règle des vingt-quatre heures est respectée en pratique courante ?"
+    },
+    {
+      "chapter": "Délais d'endoscopie et effet week-end",
+      "speaker": "CAMILLE",
+      "text": "Eh bien c'est le premier signal d'alarme de l'étude : parmi les épisodes pour lesquels les horaires étaient renseignés avec précision, seulement quarante-quatre pour cent des patients ont eu leur endoscopie dans les vingt-quatre heures. Le délai médian atteignait vingt-six heures !"
+    },
+    {
+      "chapter": "Délais d'endoscopie et effet week-end",
+      "speaker": "ALEX",
+      "text": "Moins d'un patient sur deux endoscopé dans les vingt-quatre heures, c'est frappant. Et j'imagine que le week-end, la situation se dégrade encore ?"
+    },
+    {
+      "chapter": "Délais d'endoscopie et effet week-end",
+      "speaker": "CAMILLE",
+      "text": "Tout à fait, l'effet week-end ressort nettement. En semaine, quarante-cinq pour cent des patients étaient endoscopés dans les vingt-quatre heures, contre trente-neuf pour cent seulement lorsqu'ils se présentaient le week-end. Et pour les hémorragies sur varices œsophagiennes ou gastriques, où les recommandations demandent un geste encore plus rapide, dans les douze heures, ce seuil n'était atteint que dans trente-neuf pour cent des cas."
+    },
+    {
+      "chapter": "Délais d'endoscopie et effet week-end",
+      "speaker": "ALEX",
+      "text": "Donc même dans un réseau organisé à l'échelle nationale, l'accès rapide à l'endoscopie en urgence — particulièrement le week-end et pour les suspicions d'hypertension portale — reste un vrai goulot d'étranglement logistique."
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "CAMILLE",
+      "text": "Oui, mais le délai ne fait pas tout : il faut aussi regarder ce que l'endoscopiste fait une fois devant la lésion. Et là encore, les résultats sont très instructifs pour notre pratique en salle."
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "ALEX",
+      "text": "Sur les ulcères qui saignent en jet, les Forrest 1A, j'espère qu'on est à cent pour cent de traitement !"
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "CAMILLE",
+      "text": "Oui, bonne nouvelle de ce côté-là : cent pour cent des ulcères Forrest 1A avec saignement artériel en jet ont reçu un traitement endoscopique, et quatre-vingt-seize pour cent des Forrest 2A avec vaisseau visible ont été traités. Pour les varices porteuses de signes à haut risque, on est à quatre-vingt-dix pour cent d'hémostase documentée."
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "ALEX",
+      "text": "Alors où est la faille ?"
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "CAMILLE",
+      "text": "Il y a deux angles morts très nets. Le premier, c'est l'ulcère Forrest 1B, celui qui présente un suintement hémorragique en nappe : seulement quatre-vingts pour cent ont eu un geste d'hémostase enregistré. Ça veut dire qu'un patient sur cinq avec un saignement actif en suintement n'a pas eu de traitement hémostatique documenté !"
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "ALEX",
+      "text": "Un sur cinq sur un Forrest 1B, c'est énorme. Et quel est le deuxième piège technique mis en évidence par cet audit ?"
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "CAMILLE",
+      "text": "C'est un réflexe que l'on croit disparu, et pourtant : parmi les hémorragies non variqueuses où l'endoscopiste a utilisé de l'adrénaline, treize pour cent des patients n'ont reçu que de l'adrénaline en monothérapie !"
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "ALEX",
+      "text": "Treize pour cent d'adrénaline seule, soit plus d'un cas sur huit ! Or on sait que les recommandations proscrivent formellement la monothérapie à l'adrénaline."
+    },
+    {
+      "chapter": "Hémostase ciblée : les angles morts à corriger",
+      "speaker": "CAMILLE",
+      "text": "Exactement. L'injection d'adrénaline dilue et ralentit le saignement sur le moment pour dégager le champ visuel, mais son effet est transitoire. Elle doit impérativement être combinée à un deuxième traitement hémostatique — mécanique par clip, ou thermique par coagulation — sinon le risque de resaignement repart très vite."
+    },
+    {
+      "chapter": "Moins de récidives hémorragiques, mais des priorités intactes",
+      "speaker": "ALEX",
+      "text": "Au final, si on regarde l'issue clinique pour les patients, est-ce que la récidive hémorragique a diminué depuis l'audit de deux mille sept ?"
+    },
+    {
+      "chapter": "Moins de récidives hémorragiques, mais des priorités intactes",
+      "speaker": "CAMILLE",
+      "text": "Oui, c'est la note encourageante de ce travail. Après ajustement sur la gravité initiale des patients, le taux standardisé de récidive hémorragique est passé de treize virgule quatre pour cent en deux mille sept à dix virgule deux pour cent dans cet audit récent. Globalement, parmi les cas évaluables pour l'adhérence complète, quatre-vingt-trois pour cent ont reçu un traitement conforme aux recommandations, même si cette conformité globale n'était pas associée à elle seule à une différence de récidive hémorragique dans l'analyse exploratoire."
+    },
+    {
+      "chapter": "Moins de récidives hémorragiques, mais des priorités intactes",
+      "speaker": "ALEX",
+      "text": "Comment interpréter ce recul global des récidives malgré des délais encore trop longs ?"
+    },
+    {
+      "chapter": "Moins de récidives hémorragiques, mais des priorités intactes",
+      "speaker": "CAMILLE",
+      "text": "Probablement grâce aux progrès globaux de la prise en charge péri-endoscopique et des techniques d'hémostase au fil des années. Mais les auteurs sont très clairs dans leur conclusion : d'importantes marges de progression subsistent, tant sur la rapidité d'accès à l'endoscopie que sur la justesse du geste selon la lésion. Ils appellent à trois priorités : renforcer l'accès à l'endoscopie le week-end, structurer la formation par compétences à l'hémostase endoscopique, et suivre des indicateurs nationaux de qualité."
+    },
+    {
+      "chapter": "Réflexes pratiques pour la garde et le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Camille, si on traduit tout cela en réflexes immédiatement applicables dès notre prochaine garde d'endoscopie, qu'est-ce qu'on retient ?"
+    },
+    {
+      "chapter": "Réflexes pratiques pour la garde et le compte-rendu",
+      "speaker": "CAMILLE",
+      "text": "Quatre points très simples et très concrets. Premier point : anticipez l'organisation des astreintes le week-end pour ne pas laisser dériver les délais au-delà de vingt-quatre heures — et viser moins de douze heures dès qu'on suspecte une hémorragie variqueuse. Deuxième point : devant un ulcère Forrest 1B en suintement, ne considérez jamais que ce n'est qu'un petit saignement spontané ; traitez-le systématiquement comme un saignement actif. Troisième point : bannissez définitivement l'adrénaline seule. Si vous sortez l'aiguille d'adrénaline pour éclaircir le champ sur une hémorragie non variqueuse, préparez immédiatement un clip ou une sonde thermique dans le même temps opératoire. Et quatrième point, dans votre compte-rendu d'endoscopie : notez clairement l'heure du geste par rapport à l'admission, la classification de Forrest exacte ou les signes de gravité variqueux, et chaque modalité d'hémostase associée, pour que la qualité du geste soit traçable et compréhensible par toute l'équipe."
+    },
+    {
+      "chapter": "Réflexes pratiques pour la garde et le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Des messages simples qui font vraiment la différence en urgence et pendant les gardes du week-end. Merci Camille, et à demain pour un nouvel épisode d'Endoscopie Q1 Quotidien !"
+    }
+  ]
+}
