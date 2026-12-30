@@ -1,5 +1,27 @@
 [
   {
+    "id": "ep_2026-12-30",
+    "date": "2026-12-30",
+    "title": "Hémorragie digestive haute aiguë : délais, hémostase et effet week-end",
+    "article_title": "Endoscopic management for acute upper gastrointestinal bleeding: a UK-wide audit of practice and outcomes.",
+    "authors": "Nigam GB, Hearnshaw S, Oakland K, Grant-Casey J, Goodwin SW, Morris AJ, Uberoi R, Jairath V, Travis S, Murphy MF, AUGIB audit 2022 collaborator, UK, Stanley AJ, Douds A",
+    "pub_date": "Décembre 2026 (Epub 29 décembre 2026)",
+    "journal": "Gastroenterology",
+    "pmid": "43254323",
+    "doi": "10.1053/j.gastro.2026.12.012",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254323/",
+    "audio": "audio/ep_2026-12-30.mp3",
+    "duration_sec": 317,
+    "duration_label": "5 min 17 s",
+    "summary": "Audit prospectif national britannique (147 hôpitaux, 5 141 épisodes dont 4 279 endoscopies hospitalières) évaluant l'adhérence aux recommandations (NICE, BSG, ESGE) sur les délais, l'hémostase ciblée et la bithérapie à l'adrénaline dans l'hémorragie digestive haute aiguë, et comparant la récidive hémorragique à l'audit de 2007.",
+    "key_points": [
+      "Moins d'un patient sur deux (44 %) bénéficie d'une endoscopie dans les 24 heures (médiane 26 heures), avec un effet week-end marqué (39 % vs 45 % en semaine), et seulement 39 % des hémorragies variqueuses sont explorées dans les 12 heures.",
+      "Si les ulcères Forrest Ia (100 %) et IIa (96 %) sont largement traités, 20 % des Forrest Ib en suintement n'ont pas d'hémostase enregistrée et 13 % des hémorragies non variqueuses traitées par adrénaline reçoivent encore une monothérapie.",
+      "Le taux standardisé de récidive hémorragique a reculé de 13,4 % en 2007 à 10,2 %, mais d'importantes marges d'amélioration persistent sur l'accès au geste et la compétence technique.",
+      "Réflexes en garde et dans le compte-rendu : proscrire l'adrénaline seule (toujours associer clip ou thermocoagulation), traiter systématiquement les Forrest Ib, et tracer délai, classification et modalités combinées."
+    ]
+  },
+  {
     "id": "ep_2026-12-29",
     "date": "2026-12-29",
     "title": "Drainage biliaire palliatif par CPRE : quelle prothèse métallique choisir ?",
