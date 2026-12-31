@@ -1,5 +1,27 @@
 [
   {
+    "id": "ep_2026-12-31",
+    "date": "2026-12-31",
+    "title": "Métaplasie intestinale gastrique : évaluer et stadifier à l'endoscopie (consensus EDGE)",
+    "article_title": "International consensus on the endoscopic detection, grading and evaluation of gastric intestinal metaplasia: EDGE consensus.",
+    "authors": "Shah SC, Pimentel-Nunes P, Kroner PT, Li D, Leung WK, Kuipers EJ, Esposito G, Sugano K, Tomizawa Y, Wang AY, Voiosu A, Hassan C, Riquelme A, Uedo N, Abe S, Buxbaum J, Dinis-Ribeiro M",
+    "pub_date": "Décembre 2026 (Epub 23 décembre 2026)",
+    "journal": "Gut",
+    "pmid": "43234605",
+    "doi": "10.1136/gutjnl-2026-340043",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43234605/",
+    "audio": "audio/ep_2026-12-31.mp3",
+    "duration_sec": 324,
+    "duration_label": "5 min 24 s",
+    "summary": "Consensus Delphi international (EDGE, 17 experts, accord sur 15 des 16 propositions) définissant un cadre standardisé de détection, de caractérisation et de stadification endoscopique de la métaplasie intestinale gastrique (MIG) afin de stratifier le risque de cancer gastrique et d'adapter la stratégie biopsique.",
+    "key_points": [
+      "La MIG peut être diagnostiquée de façon fiable par imagerie endoscopique rehaussée (chromoendoscopie virtuelle), avec un objectif de compétence fixé à plus de 80 % de concordance entre suspicion endoscopique et confirmation histologique.",
+      "Trois compartiments de référence structurent la stadification endoscopique : l'antre, l'incisure angulaire et le corps gastrique ; une atteinte estimée > 30 % dans un compartiment définit une MIG anatomiquement étendue.",
+      "Chez un endoscopiste compétent, l'examen initial repose sur des biopsies ciblées des zones suspectes (avec ou sans cartographie systématique) ; en surveillance, les biopsies deviennent inutiles sauf suspicion de progression.",
+      "Si la maîtrise endoscopique est suboptimale ou inconnue, maintenir des biopsies systématiques de cartographie lors de l'examen initial chez les patients à risque accru de cancer gastrique."
+    ]
+  },
+  {
     "id": "ep_2026-12-30",
     "date": "2026-12-30",
     "title": "Hémorragie digestive haute aiguë : délais, hémostase et effet week-end",
