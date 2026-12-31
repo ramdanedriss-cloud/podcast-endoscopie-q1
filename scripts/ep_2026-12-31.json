@@ -1,0 +1,129 @@
+{
+  "segments": [
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Bonsoir à tous et bienvenue dans Endoscopie Q1 Quotidien. Camille, ce soir on s'intéresse à un grand classique de la gastroscopie quotidienne : la métaplasie intestinale gastrique. On sait que son étendue conditionne le risque de cancer gastrique et le rythme de surveillance. Pourtant, en salle d'endoscopie, chacun décrit un peu l'estomac à sa façon avant de faire des biopsies un peu partout... Est-ce que ça va enfin changer ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "CAMILLE",
+      "text": "Justement, Alex, c'est tout l'enjeu d'un nouveau consensus international publié dans la revue Gut, baptisé le consensus EDGE. Dix-sept gastroentérologues experts de la métaplasie intestinale gastrique ont mené un travail de consensus de type Delphi pour répondre à une question très concrète : comment détecter, caractériser et surtout graduer la métaplasie intestinale directement à l'endoscopie, afin de standardiser la stratification du risque de cancer gastrique ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Et les experts ont réussi à s'accorder sur un cadre commun ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "CAMILLE",
+      "text": "Oui, très largement : sur seize propositions soumises au vote, quinze ont obtenu un consensus d'au moins quatre-vingts pour cent des experts. Et le message fondamental de ce texte est très fort : on entre dans une approche de stadification guidée par l'endoscopie, et non plus uniquement aveugle par les biopsies."
+    },
+    {
+      "chapter": "Détection endoscopique et seuil de compétence",
+      "speaker": "ALEX",
+      "text": "Concrètement, est-ce que les experts considèrent qu'on peut vraiment diagnostiquer la métaplasie intestinale gastrique de façon fiable à l'œil nu, ou plutôt avec nos endoscopes modernes ?"
+    },
+    {
+      "chapter": "Détection endoscopique et seuil de compétence",
+      "speaker": "CAMILLE",
+      "text": "Le consensus est unanime : oui, la métaplasie intestinale gastrique peut être diagnostiquée de manière fiable à l'endoscopie à condition d'utiliser l'imagerie endoscopique rehaussée, autrement dit la chromoendoscopie virtuelle. Et tous les experts s'accordent sur le fait que son étendue endoscopique est directement corrélée au risque de cancer gastrique."
+    },
+    {
+      "chapter": "Détection endoscopique et seuil de compétence",
+      "speaker": "ALEX",
+      "text": "Sauf qu'entre un expert qui repère la métaplasie au premier coup d'œil et un endoscopiste moins habitué, il peut y avoir un écart. Le consensus fixe-t-il un niveau minimal de maîtrise ?"
+    },
+    {
+      "chapter": "Détection endoscopique et seuil de compétence",
+      "speaker": "CAMILLE",
+      "text": "Tout à fait, et c'est un point clé du document. Les experts insistent sur le fait que la compétence de l'opérateur est indispensable, et ils fixent un seuil de référence très précis : il faut atteindre plus de quatre-vingts pour cent de concordance entre la suspicion endoscopique de métaplasie intestinale et la confirmation histologique par les biopsies."
+    },
+    {
+      "chapter": "Détection endoscopique et seuil de compétence",
+      "speaker": "ALEX",
+      "text": "Plus de quatre-vingts pour cent de concordance endoscopie-histologie ! C'est un vrai critère d'auto-évaluation pour chacun d'entre nous au quotidien : quand on suspecte une plage de métaplasie en chromoendoscopie virtuelle et qu'on la biopsie, l'anatomopathologiste doit la confirmer plus de quatre fois sur cinq."
+    },
+    {
+      "chapter": "Détection endoscopique et seuil de compétence",
+      "speaker": "CAMILLE",
+      "text": "Exactement. Et tant que cette maîtrise n'est pas atteinte ou vérifiée, le consensus reste très prudent sur l'allègement des biopsies, on va y revenir tout de suite."
+    },
+    {
+      "chapter": "Les trois compartiments et le seuil des trente pour cent",
+      "speaker": "ALEX",
+      "text": "Alors, une fois qu'on a repéré la métaplasie intestinale en chromoendoscopie virtuelle, comment la graduer de manière standardisée ? Quelles zones de l'estomac faut-il évaluer ?"
+    },
+    {
+      "chapter": "Les trois compartiments et le seuil des trente pour cent",
+      "speaker": "CAMILLE",
+      "text": "Le consensus EDGE tranche très clairement en retenant trois compartiments anatomiques de base pour le système de stadification : l'antre, l'incisure angulaire et le corps gastrique."
+    },
+    {
+      "chapter": "Les trois compartiments et le seuil des trente pour cent",
+      "speaker": "ALEX",
+      "text": "Antre, incisure et corps. Et comment mesure-t-on la charge de métaplasie dans chacun de ces trois compartiments ?"
+    },
+    {
+      "chapter": "Les trois compartiments et le seuil des trente pour cent",
+      "speaker": "CAMILLE",
+      "text": "Par une estimation endoscopique de la proportion de surface atteinte dans chaque compartiment. Et là encore, les experts donnent un chiffre repère extrêmement simple à mémoriser : au-delà de trente pour cent d'atteinte dans un compartiment donné, la métaplasie intestinale est définie comme anatomiquement étendue dans ce compartiment."
+    },
+    {
+      "chapter": "Les trois compartiments et le seuil des trente pour cent",
+      "speaker": "ALEX",
+      "text": "Trente pour cent ! Donc pendant la gastroscopie, on ne se contente plus d'écrire « aspect hétérogène de l'antre ». On examine méthodiquement l'antre, l'incisure et le corps en chromoendoscopie virtuelle, et pour chaque compartiment on estime si l'atteinte dépasse ou non trente pour cent de la surface."
+    },
+    {
+      "chapter": "Les trois compartiments et le seuil des trente pour cent",
+      "speaker": "CAMILLE",
+      "text": "C'est exactement cela. Cette estimation compartiment par compartiment devient la mesure principale de l'extension, ce qui permet d'avoir un langage commun entre endoscopistes et une évaluation reproductible du niveau de risque gastrique."
+    },
+    {
+      "chapter": "Quelles biopsies faire : index versus surveillance",
+      "speaker": "ALEX",
+      "text": "Venons-en à la question la plus pratique en salle : combien de flacons et quelles biopsies doit-on réaliser ? Est-ce qu'on continue les biopsies systématiques de cartographie partout dans l'estomac ?"
+    },
+    {
+      "chapter": "Quelles biopsies faire : index versus surveillance",
+      "speaker": "CAMILLE",
+      "text": "La réponse du consensus EDGE dépend directement de deux éléments : le moment de l'examen — gastroscopie initiale ou suivi — et le niveau de maîtrise de l'endoscopiste."
+    },
+    {
+      "chapter": "Quelles biopsies faire : index versus surveillance",
+      "speaker": "ALEX",
+      "text": "Commençons par le cas d'un endoscopiste entraîné, qui maîtrise bien la détection en imagerie rehaussée."
+    },
+    {
+      "chapter": "Quelles biopsies faire : index versus surveillance",
+      "speaker": "CAMILLE",
+      "text": "Lors de l'examen initial, chez un opérateur compétent, le consensus valide la réalisation de biopsies ciblées sur les zones suspectes de métaplasie intestinale, accompagnées ou non de biopsies systématiques non ciblées de cartographie. Et c'est lors de l'endoscopie de surveillance que le changement est le plus marquant : chez un opérateur compétent, les experts estiment que les biopsies ne sont pas nécessaires pendant le suivi, sauf si une progression de la métaplasie intestinale est suspectée à l'endoscopie."
+    },
+    {
+      "chapter": "Quelles biopsies faire : index versus surveillance",
+      "speaker": "ALEX",
+      "text": "Ah oui ! Éviter des biopsies systématiques inutiles lors des gastroscopies de surveillance quand l'endoscopie haute définition ne montre pas de progression, c'est un gain de temps et de coût anatomopathologique majeur. Mais qu'en est-il si l'endoscopiste n'a pas encore cette compétence optimale, ou si son niveau de performance n'est pas connu ?"
+    },
+    {
+      "chapter": "Quelles biopsies faire : index versus surveillance",
+      "speaker": "CAMILLE",
+      "text": "Là, les experts sont catégoriques : pour les endoscopistes dont la compétence est suboptimale ou inconnue, les biopsies systématiques de cartographie restent recommandées lors de l'examen initial chez les patients à risque accru de cancer gastrique. Le consensus souligne d'ailleurs qu'une formation structurée et une meilleure reproductibilité sont indispensables avant de généraliser partout des approches avec peu ou pas de biopsies."
+    },
+    {
+      "chapter": "Réflexes en salle et dans le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Camille, si on résume les réflexes immédiats à adopter dès notre prochaine vacation de gastroscopies ?"
+    },
+    {
+      "chapter": "Réflexes en salle et dans le compte-rendu",
+      "speaker": "CAMILLE",
+      "text": "Quatre réflexes très simples. Premier réflexe : activez systématiquement la chromoendoscopie virtuelle pour inspecter l'estomac lorsque vous recherchez ou suivez une métaplasie intestinale. Deuxième réflexe : évaluez et notez séparément les trois compartiments clés — l'antre, l'incisure et le corps gastrique — en précisant pour chacun si l'atteinte estimée dépasse le seuil de trente pour cent, synonyme d'atteinte anatomiquement étendue. Troisième réflexe : vérifiez votre propre concordance entre vos suspicions endoscopiques et les résultats histologiques pour vous situer par rapport au seuil de quatre-vingts pour cent ; tant que vous débutez ou en cas de doute, maintenez une cartographie biopsique systématique à l'examen initial chez les patients à risque. Et quatrième réflexe : si vous êtes formé et sûr de votre évaluation, ciblez vos biopsies sur les plages suspectes à l'examen initial, et en surveillance ne rebiopsiez que si vous suspectez une progression endoscopique ou une lésion focale."
+    },
+    {
+      "chapter": "Réflexes en salle et dans le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Une feuille de route claire, pragmatique, et directement applicable dans nos comptes-rendus de gastroscopie. Merci Camille, et à demain pour un nouvel épisode d'Endoscopie Q1 Quotidien !"
+    }
+  ]
+}
