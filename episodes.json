@@ -1,5 +1,27 @@
 [
   {
+    "id": "ep_2027-01-01",
+    "date": "2027-01-01",
+    "title": "Test fécal positif et coloscopie normale : faut-il faire une gastroscopie ?",
+    "article_title": "Yield of Esophagogastroduodenoscopy After a Positive Stool-Based Screening Test and Negative Colonoscopy: A Systematic Review and Meta-Analysis.",
+    "authors": "Kata P, Ahmad NZ, Perisetti A, Mohan BP",
+    "pub_date": "Décembre 2026 (Epub 28 décembre 2026)",
+    "journal": "Gastrointestinal Endoscopy",
+    "pmid": "43250918",
+    "doi": "10.1016/j.gie.2026.12.035",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43250918/",
+    "audio": "audio/ep_2027-01-01.mp3",
+    "duration_sec": 324,
+    "duration_label": "5 min 24 s",
+    "summary": "Revue systématique et méta-analyse (22 études, 11 519 patients) évaluant le rendement diagnostique de l'œso-gastro-duodénoscopie (EGD) après un test de dépistage fécal positif (gFOBT ou FIT) et une coloscopie normale, et comparant la prévalence des lésions digestives hautes entre les deux types de tests.",
+    "key_points": [
+      "La gastroscopie identifie des anomalies cliniquement significatives chez environ un patient sur quatre (25,2 %) après un test fécal positif et une coloscopie négative.",
+      "Les lésions les plus fréquentes sont inflammatoires (19,6 %) et ulcéreuses (13,2 %), devant les autres lésions (6,4 %), les lésions vasculaires (1,8 %), les cancers digestifs hauts (0,66 %) et les lésions structurelles (0,40 %).",
+      "Aucune différence de rendement diagnostique n'est démontrée entre les études utilisant le test immunologique FIT (19,6 %) et celles utilisant le test au gaïac gFOBT (21,2 % ; p = 0,88).",
+      "En pratique : vérifier d'abord la qualité irréprochable de la coloscopie négative, ne pas écarter la gastroscopie au seul motif d'un test FIT, et documenter de façon structurée l'indication et l'état muqueux œso-gastro-duodénal."
+    ]
+  },
+  {
     "id": "ep_2026-12-31",
     "date": "2026-12-31",
     "title": "Métaplasie intestinale gastrique : évaluer et stadifier à l'endoscopie (consensus EDGE)",
