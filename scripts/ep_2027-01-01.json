@@ -1,0 +1,109 @@
+{
+  "segments": [
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Bonsoir à tous et bienvenue dans Endoscopie Q1 Quotidien. Camille, ce soir on aborde une situation clinique que tous les gastroentérologues rencontrent plusieurs fois par semaine. Un patient se présente pour un test de dépistage fécal positif. On réalise une coloscopie complète, bien préparée... et elle est strictement normale. Immédiatement, la question tombe : faut-il pousser les explorations avec une gastroscopie ?"
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "CAMILLE",
+      "text": "C'est un grand classique du quotidien, Alex, et les avis en équipe divergent souvent ! Pendant longtemps, beaucoup d'entre nous ont raisonné selon le type de test utilisé : on entendait dire qu'avec l'ancien test au gaïac, le sang digéré venu de l'estomac pouvait positiver le test, alors qu'avec le test immunologique fécal moderne, le FIT, l'hémoglobine haute serait dégradée en amont et donc qu'une gastroscopie ne servirait à rien."
+    },
+    {
+      "chapter": "Introduction",
+      "speaker": "ALEX",
+      "text": "Justement, est-ce que cette distinction tient vraiment la route quand on regarde les données publiées ? Une nouvelle méta-analyse vient-elle trancher le débat ?"
+    },
+    {
+      "chapter": "Un rendement global d'environ un patient sur quatre",
+      "speaker": "CAMILLE",
+      "text": "Oui, une revue systématique avec méta-analyse publiée dans Gastrointestinal Endoscopy s'est précisément penchée sur le rendement diagnostique de la gastroscopie chez les patients ayant un test fécal positif — qu'il s'agisse d'un test au gaïac ou d'un test immunologique FIT — et une coloscopie normale. Les auteurs ont compilé vingt-deux études pour mesurer la fréquence réelle des lésions digestives hautes cliniquement significatives, et comparer directement les deux types de tests."
+    },
+    {
+      "chapter": "Un rendement global d'environ un patient sur quatre",
+      "speaker": "ALEX",
+      "text": "Alors, premier chiffre repère très concret pour la consultation : quand on fait une gastroscopie dans ce contexte de test fécal positif et de coloscopie normale, dans quelle proportion trouve-t-on quelque chose de cliniquement significatif ?"
+    },
+    {
+      "chapter": "Un rendement global d'environ un patient sur quatre",
+      "speaker": "CAMILLE",
+      "text": "Environ un patient sur quatre ! La prévalence poolée de lésions cliniquement significatives à la gastroscopie atteint vingt-cinq virgule deux pour cent. Autrement dit, chez un quart des patients explorés par voie haute après une coloscopie négative, l'examen retrouve une anomalie significative."
+    },
+    {
+      "chapter": "Un rendement global d'environ un patient sur quatre",
+      "speaker": "ALEX",
+      "text": "Un patient sur quatre, c'est loin d'être anecdotique ! Mais attention : « lésion cliniquement significative » en endoscopie, ça recouvre des réalités très différentes selon qu'on parle d'une simple gastrite ou d'un cancer gastrique. Qu'est-ce qu'on trouve exactement en haut ?"
+    },
+    {
+      "chapter": "Quelles lésions retrouve-t-on à la gastroscopie ?",
+      "speaker": "CAMILLE",
+      "text": "C'est la nuance essentielle de cette méta-analyse, et elle doit guider notre discours au patient. Les lésions les plus fréquentes sont de loin les lésions inflammatoires, retrouvées chez près d'un patient sur cinq, soit environ vingt pour cent des examens. Juste derrière arrivent les lésions ulcéreuses, présentes dans environ treize pour cent des cas."
+    },
+    {
+      "chapter": "Quelles lésions retrouve-t-on à la gastroscopie ?",
+      "speaker": "ALEX",
+      "text": "Donc majorité d'œsophagites, de gastrites, de duodénites ou d'ulcères gastroduodénaux. Et pour les autres causes possibles de saignement ou d'anomalie haute ?"
+    },
+    {
+      "chapter": "Quelles lésions retrouve-t-on à la gastroscopie ?",
+      "speaker": "CAMILLE",
+      "text": "Les autres lésions diverses représentent environ six pour cent, et les lésions vasculaires — typiquement des angiodysplasies ou des ectasies vasculaires — comptent pour près de deux pour cent, exactement un virgule huit pour cent. Quant aux lésions structurelles, elles restent rares, autour de zéro virgule quatre pour cent."
+    },
+    {
+      "chapter": "Quelles lésions retrouve-t-on à la gastroscopie ?",
+      "speaker": "ALEX",
+      "text": "Et la question que tout le monde a en tête au moment d'annoncer ou non une gastroscopie au patient : quel est le taux de cancers digestifs hauts découverts dans cette situation ?"
+    },
+    {
+      "chapter": "Quelles lésions retrouve-t-on à la gastroscopie ?",
+      "speaker": "CAMILLE",
+      "text": "Le taux de cancers œsogastriques ou duodénaux dans cette population est de zéro virgule soixante-six pour cent. C'est moins d'un pour cent — environ six à sept patients pour mille — mais ce n'est pas zéro. Cela montre bien deux choses complémentaires : d'une part, dans la grande majorité des cas, on ne découvre pas une tumeur maligne cachée, mais plutôt une pathologie inflammatoire ou ulcéreuse accessible à un traitement médical ; d'autre part, le risque néoplasique haut reste faible mais réel, ce qui interdit de banaliser systématiquement l'étage supérieur sans réflexion clinique."
+    },
+    {
+      "chapter": "Test immunologique FIT ou test au gaïac : même verdict ?",
+      "speaker": "ALEX",
+      "text": "Venons-en maintenant à l'argument qu'on entend le plus souvent en salle d'endoscopie : « C'était un test immunologique FIT, donc inutile de regarder en haut ». Est-ce que la méta-analyse confirme que le test immunologique donne moins de lésions hautes que le test au gaïac ?"
+    },
+    {
+      "chapter": "Test immunologique FIT ou test au gaïac : même verdict ?",
+      "speaker": "CAMILLE",
+      "text": "Eh bien non ! C'est probablement le message le plus contre-intuitif et le plus utile de ce travail : les auteurs ne retrouvent aucune preuve que le rendement de la gastroscopie diffère entre les deux tests. Dans les études utilisant un test immunologique FIT, le rendement global est d'environ vingt pour cent, et dans celles utilisant un test au gaïac, il est d'environ vingt et un pour cent, avec des estimations qui se chevauchent largement."
+    },
+    {
+      "chapter": "Test immunologique FIT ou test au gaïac : même verdict ?",
+      "speaker": "ALEX",
+      "text": "Vingt pour cent contre vingt et un pour cent ! Donc l'idée reçue selon laquelle un test au gaïac positif justifierait une gastroscopie alors qu'un test immunologique FIT positif en dispenserait automatiquement ne tient pas devant les données actuelles."
+    },
+    {
+      "chapter": "Test immunologique FIT ou test au gaïac : même verdict ?",
+      "speaker": "CAMILLE",
+      "text": "Exactement. Il ne faut donc pas utiliser le seul type de test fécal — immunologique versus gaïac — comme un argument mécanique pour exclure d'emblée une lésion digestive haute. En pratique, cela rappelle aussi une limite importante de la littérature : cette méta-analyse évalue la prévalence des lésions retrouvées chez les patients ayant eu une gastroscopie, mais ne suffit pas à elle seule à imposer une gastroscopie systématique chez tous les patients asymptomatiques après un test positif et une coloscopie normale. La décision doit rester contextualisée."
+    },
+    {
+      "chapter": "Réflexes en consultation et dans le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Camille, si on traduit tout cela en réflexes très concrets dès demain matin au bloc et en consultation post-coloscopie ?"
+    },
+    {
+      "chapter": "Réflexes en consultation et dans le compte-rendu",
+      "speaker": "CAMILLE",
+      "text": "Quatre réflexes simples à garder en tête. Premier réflexe : avant d'incriminer l'étage haut, assurez-vous d'abord que la coloscopie était irréprochable — préparation optimale, intubation cæcale documentée et temps de retrait suffisant — pour être certain que le côlon n'est pas passé à côté d'une lésion. Deuxième réflexe : ne rejetez pas l'indication d'une gastroscopie sous le seul prétexte que le dépistage reposait sur un test immunologique FIT plutôt que sur un test au gaïac, puisque le rendement diagnostique haut est similaire, autour d'un patient sur quatre toutes lésions significatives confondues."
+    },
+    {
+      "chapter": "Réflexes en consultation et dans le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Et quand on réalise effectivement cette gastroscopie après un test fécal positif et une coloscopie normale, qu'est-ce qu'on cherche attentivement et qu'est-ce qu'on écrit dans le compte-rendu ?"
+    },
+    {
+      "chapter": "Réflexes en consultation et dans le compte-rendu",
+      "speaker": "CAMILLE",
+      "text": "Troisième réflexe, en salle : inspectez avec soin l'œsophage, l'estomac et le duodénum à la recherche en priorité des lésions inflammatoires et ulcéreuses, qui sont de loin les plus fréquentes, mais sans négliger les petites lésions vasculaires — près de deux pour cent — ni une lésion néoplasique débutante, rare à moins d'un pour cent mais décisive à ne pas manquer. Et quatrième réflexe, dans le compte-rendu et la lettre de sortie : tracez clairement l'indication — test fécal positif avec coloscopie normale —, décrivez de façon structurée l'état muqueux des trois segments hauts ainsi que les biopsies ou gestes réalisés, et si l'on décide au contraire de ne pas réaliser de gastroscopie d'emblée, expliquez la démarche partagée avec le patient et les signes d'alerte devant conduire à reconsulter rapidement."
+    },
+    {
+      "chapter": "Réflexes en consultation et dans le compte-rendu",
+      "speaker": "ALEX",
+      "text": "Des chiffres clairs pour sortir des idées reçues et mieux conseiller nos patients après une coloscopie normale sur test positif. Merci Camille, et à demain pour un nouvel épisode d'Endoscopie Q1 Quotidien !"
+    }
+  ]
+}
